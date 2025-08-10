@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: ticketing
+
+jwt:
+  secret: wM9KH+eS3p6v7Xt4v/8qxnLlXQi4v8Xzoj8YmxW5ELo=
